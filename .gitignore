@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# OCR model cache
+.paddleocr/
+.paddlex/
+
+# Raw source images
+data/raw/
+
+# Raw OCR outputs
+data/ocr/
+
+# Generated research datasets
+data/*.sqlite
+data/processed/
+data/evaluation/ground_truth.csv

@@ -1,0 +1,4 @@
+category,sample_size,correct_predictions,accuracy
+chinese,30,30,1.0
+numeric,60,60,1.0
+unit,10,10,1.0
